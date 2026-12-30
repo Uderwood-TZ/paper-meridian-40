@@ -1,0 +1,50 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm,top=22mm,bottom=21mm,headheight=21pt]{geometry}
+\usepackage{fontspec,xcolor,tabularx,array,fancyhdr,tikz}
+\usepackage[unicode,colorlinks,linkcolor=accent,urlcolor=accent]{hyperref}
+\usepackage{microtype}
+\setmainfont{TeX Gyre Heros}
+\newfontfamily\editorial{TeX Gyre Termes}
+\definecolor{ink}{HTML}{24242A}
+\definecolor{accent}{HTML}{972C42}
+\definecolor{muted}{HTML}{50585F}
+\definecolor{pale}{HTML}{F4E9EC}
+\definecolor{linen}{HTML}{F0F0F2}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\bfseries\textcolor{accent}{Paper Meridian 40}}
+\fancyhead[R]{\small\textcolor{muted}{Manuscript benchmark}}
+\fancyfoot[L]{\small\textcolor{muted}{Evidence-based cohort comparison}}
+\fancyfoot[R]{\small\textcolor{muted}{\thepage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{pale}\leaders\hrule height\headrulewidth\hfill}}
+\newcommand\kicker[1]{\par\textcolor{accent}{\bfseries\footnotesize #1}\par}
+\newcommand\sectionhead[1]{\par\vspace{2mm}{\editorial\color{ink}\Large\bfseries #1}\par\vspace{0.5mm}}
+\newcommand\hero[3]{%
+  \vspace{2mm}\textcolor{accent}{\small\bfseries BENCHMARK REPORT}\hfill
+  \textcolor{muted}{\small Target journal \enspace #1}\par
+  {\raggedright\hyphenpenalty=10000\editorial\color{ink}\fontsize{29}{30}\selectfont\bfseries #2\par}
+  {\color{ink}\rule{\linewidth}{0.8pt}}\par
+  \textcolor{muted}{\small \candidateword}\par{\large\bfseries #3}\par}
+\newcommand\candidateword{Candidate}
+\newcommand\metrics[3]{%
+  \noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{2mm}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}\hspace{4mm}}lll@{\hspace{4mm}}}
+  \textcolor{accent}{\LARGE\bfseries #1}\,/100 &
+  \textcolor{accent}{\LARGE\bfseries #2}\,/11 & \textcolor{accent}{\large\bfseries #3}\\[1pt]
+  \small Contribution score & \small Overall rank & \small Cohort benchmark
+  \end{tabular*}\vspace{2mm}}}\par}
+\newcommand\field[2]{\par{\small\textcolor{accent}{\bfseries #1}\quad #2}\par}
+\newcommand\paperhead[3]{\sectionhead{#3}\noindent
+  \colorbox{pale}{\strut\textcolor{accent}{\bfseries #1 \quad #2/100}}\enspace}
+\newenvironment{ranktable}{\small\tabularx{\linewidth}{@{}r X l r@{}}}{\endtabularx\par}
+\newenvironment{scoretable}{\vspace{2mm}\small\tabularx{\linewidth}{@{}p{38mm}r>{\raggedright\arraybackslash}X@{}}%
+  \textcolor{accent}{\bfseries Dimension} & \textcolor{accent}{\bfseries Score} &
+  \textcolor{accent}{\bfseries Basis for score} \\[4pt]\hline\rule{0pt}{12pt}}{\endtabularx\par}
+\begin{document}
+\color{ink}
+%%REPORT_BODY%%
+\end{document}

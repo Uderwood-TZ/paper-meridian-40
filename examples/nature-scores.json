@@ -1,0 +1,202 @@
+{
+  "papers": [
+    {
+      "id": "M01",
+      "scores": [
+        14,
+        26,
+        17,
+        21,
+        9
+      ],
+      "reasons": [
+        "Precursor degradation during evaporation poses a concrete barrier to uniform wafer-scale films.",
+        "The eutectic lowered the effective evaporation temperature by 36 °C on average and supported high-efficiency devices.",
+        "Crystallinity and composition measurements connect the process change to film quality, while device comparisons probe area scaling.",
+        "Steady-state efficiency on a 200 cm² device and 95% retention after 2,000 hours of damp heat support performance and durability.",
+        "The scale-up claim is supported at the reported device area, and the outdoor evidence covers two months."
+      ],
+      "next": "Map film composition across matched wafers deposited with the eutectic and conventional precursors."
+    },
+    {
+      "id": "M02",
+      "scores": [
+        14,
+        26,
+        18,
+        21,
+        8
+      ],
+      "reasons": [
+        "The question addresses the trade-off between suppressing interfacial recombination and extracting electrons.",
+        "The conjugated modulators target extraction and passivation through the same interfacial electronic design.",
+        "A PEAI control, spectroscopy and transient measurements probe the mechanism before transfer to a monolithic tandem.",
+        "Certified stabilized efficiencies in both device architectures support the performance result.",
+        "The tandem result establishes stabilized output, while the cited operating-stability measurements cover single-junction devices."
+      ],
+      "next": "Compare maximum-power-point retention for modulator-treated and PEAI-control tandems under identical continuous illumination."
+    },
+    {
+      "id": "M03",
+      "scores": [
+        14,
+        24,
+        17,
+        20,
+        8
+      ],
+      "reasons": [
+        "The study identifies two specific loss channels in a three-junction stack and locates the current bottleneck in the middle cell.",
+        "It combines wide-bandgap chemical passivation with optical tuning that redirects current generation toward the limiting cell.",
+        "Quasi-Fermi-level splitting and subcell current probe the two interventions, and certification at two areas tests their integration.",
+        "The 0.5 mA/cm² middle-cell current gain and certified steady-state efficiencies provide direct optical and device evidence.",
+        "The conclusions are supported for the three-junction stack at the two tested areas."
+      ],
+      "next": "Test all four combinations of passivation and optical interlayer on matched stacks to quantify their individual and joint effects."
+    },
+    {
+      "id": "M04",
+      "scores": [
+        13,
+        23,
+        16,
+        18,
+        8
+      ],
+      "reasons": [
+        "The interconnect must transfer charge between subcells while preserving light transmission.",
+        "The study links a 5 nm amorphous IZO interconnect to potential homogeneity and molecular anchoring.",
+        "The oxide comparison probes contact properties, while the final device integrates additional front and rear contact changes.",
+        "Independent certification at 32.5% supports the integrated stack, alongside measurements of interfacial potential and anchoring.",
+        "The device-level conclusion applies to the combined interconnect and front and rear contact changes."
+      ],
+      "next": "Measure stabilized tandem output after swapping only the interconnect oxide in otherwise identical devices."
+    },
+    {
+      "id": "M05",
+      "scores": [
+        14,
+        25,
+        17,
+        22,
+        9
+      ],
+      "reasons": [
+        "The study asks whether flexible tandem contacts can deliver efficient operation while withstanding mechanical and environmental stress.",
+        "It combines a cerium- and hydrogen-co-doped recombination contact with an annealed transparent front electrode.",
+        "Efficiency, bending, illumination and damp-heat measurements probe distinct consequences of the contact design.",
+        "Certified output and retention measurements under three stress protocols support device performance and durability.",
+        "The durability conclusions are bounded by the reported bend radius and the conditions of each lifetime test."
+      ],
+      "next": "Compare damp-heat retention for matched devices with and without the reported bending preconditioning."
+    },
+    {
+      "id": "M06",
+      "scores": [
+        15,
+        28,
+        19,
+        23,
+        9
+      ],
+      "reasons": [
+        "The question connects film growth and ion redistribution to stability in devices intended for deployment.",
+        "A single additive addresses crystallization during growth and stabilization at both film interfaces.",
+        "Related-additive screening and complementary measurements probe growth, interfacial enrichment and ion migration before device and module validation.",
+        "Certified cell and module efficiencies and measured full-size module retention provide evidence across device scales and operating settings.",
+        "The full-size field result supports 51-day retention, with the micro-module observations covering a different interval."
+      ],
+      "next": "Track matched full-size modules with and without the additive at maximum power on the same vehicle over a longer interval."
+    },
+    {
+      "id": "M07",
+      "scores": [
+        13,
+        24,
+        18,
+        21,
+        9
+      ],
+      "reasons": [
+        "The question targets the need to reduce top-interface recombination while preserving selective electron extraction.",
+        "The LiF and diammonium-diiodide bilayer adds a molecular passivation step to the ultrathin LiF contact.",
+        "Untreated, LiF-only and bilayer comparisons use complementary measurements of potential, composition and interfacial chemistry.",
+        "Interface measurements, independently certified stabilized efficiency, fill factor and voltage support the bilayer and device results.",
+        "The certified efficiency supports the integrated bilayer and double-textured silicon stack."
+      ],
+      "next": "Compare stabilized output in matched double-textured tandems that differ only by the diammonium-diiodide layer."
+    },
+    {
+      "id": "M08",
+      "scores": [
+        13,
+        24,
+        16,
+        19,
+        8
+      ],
+      "reasons": [
+        "The question links spatial potential variation at the wide-bandgap electron contact to recombination at relevant device areas.",
+        "The mixed treatment pairs molecules intended to serve complementary passivation and transport functions.",
+        "Square-centimetre subcell measurements probe the contact before integration into an all-perovskite tandem.",
+        "Contact-homogeneity evidence, subcell voltage and certified tandem efficiency support the intervention at both device stages.",
+        "The efficiency conclusion applies directly to the tested all-perovskite architecture."
+      ],
+      "next": "Compare untreated, single-molecule and mixed treatments on matched subcells using spatial potential maps and an electron-extraction measurement."
+    },
+    {
+      "id": "M09",
+      "scores": [
+        14,
+        27,
+        18,
+        23,
+        9
+      ],
+      "reasons": [
+        "The question connects deposition damage and mechanically driven delamination to flexible tandem reliability.",
+        "The loose and dense tin oxide layers assign strain accommodation and electrical contact to different parts of the buffer stack.",
+        "Purge-time tuning provides a deposition variable, and coupon and wafer tests probe efficiency, bending and thermal cycling.",
+        "Certified efficiencies at two areas and over 97% retention after 43,000 bends support scale-up and mechanical durability.",
+        "The durability conclusion is supported at the reported bend radius and within the stated thermal cycling protocol."
+      ],
+      "next": "Compare the onset of delamination during identical bending cycles in matched devices with the bilayer and with dense tin oxide alone."
+    },
+    {
+      "id": "M10",
+      "scores": [
+        13,
+        26,
+        17,
+        20,
+        8
+      ],
+      "reasons": [
+        "The question identifies a specific trade-off between molecular conjugation and contact coverage on textured silicon.",
+        "The tailored molecular contact uses conjugation and packing as design variables for uniform coverage and charge extraction.",
+        "The molecular series links structural changes to coverage, alignment, extraction and film growth before tandem integration.",
+        "Certified stabilized efficiency and an 85% fill factor substantiate the optimized device result.",
+        "The supplied evidence supports performance on the tested textured silicon stack, with yield beyond the demonstrated device unresolved."
+      ],
+      "next": "Measure the fill-factor distribution and yield against a predefined threshold across multiple textured tandem fabrication batches."
+    },
+    {
+      "id": "M11",
+      "scores": [
+        13,
+        24,
+        16,
+        19,
+        8
+      ],
+      "reasons": [
+        "Uneven molecular packing on textured silicon gives the study a specific buried-interface recombination problem to address.",
+        "The carbazole-based monolayer makes molecular asymmetry a design variable for coverage, alignment and hole selection.",
+        "Buried-interface characterization and quasi-Fermi-level splitting probe the contact before integration into textured tandems.",
+        "The reported voltage near 2 V and certified efficiency support the device result alongside the interfacial measurements.",
+        "The supplied evidence supports efficiency and interface behavior in the tested stack, with limited detail on scale and durability."
+      ],
+      "next": "Compare the asymmetric monolayer with a matched symmetric analogue at equal loading on the same silicon texture and measure quasi-Fermi-level splitting."
+    }
+  ]
+}

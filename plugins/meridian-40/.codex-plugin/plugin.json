@@ -1,0 +1,15 @@
+{
+  "name": "meridian-40",
+  "version": "0.1.1",
+  "description": "Benchmark a manuscript against ten closely matched papers from its target journal. Deliver a scored, source-linked PDF.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Paper Meridian 40",
+    "shortDescription": "Compare your manuscript with ten journal papers and get a scored PDF.",
+    "brandColor": "#972C42",
+    "composerIcon": "./assets/meridian.svg",
+    "defaultPrompt": [
+      "Benchmark my manuscript against ten closely matched papers from my target journal."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "meridian40",
+  "interface": {
+    "displayName": "Paper Meridian 40"
+  },
+  "plugins": [
+    {
+      "name": "meridian-40",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meridian-40"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

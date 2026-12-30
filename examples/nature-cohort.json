@@ -1,0 +1,200 @@
+{
+  "venue": "Nature",
+  "topic": "Interface and integration losses in perovskite multijunction photovoltaics",
+  "coverage": "Public abstracts and selected article excerpts",
+  "scope": "Retrospective demonstration spanning 2023–2026. Two records deliberately extend the architecture to three junctions or an all-perovskite bottom cell while preserving the contact-loss question. Device efficiencies cannot be ranked across differing stacks, active areas and test conditions.",
+  "papers": [
+    {
+      "title": "Enhanced optoelectronic coupling for perovskite/silicon tandem solar cells",
+      "year": 2023,
+      "doi": "10.1038/s41586-023-06667-4",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "match": "Same monolithic perovskite/silicon stack and recombination/extraction problem. The intervention targets the recombination junction and contacts instead of the top electron contact.",
+      "background": "Charge transfer between the two subcells depends on the interconnecting conducting oxide and the anchored molecular contact.",
+      "question": "Can the interconnect improve electrical contact while limiting optical loss?",
+      "design": "Compare amorphous and crystalline interconnect oxides, characterize potential homogeneity and molecular anchoring, then combine the 5 nm amorphous IZO interconnect with changes to front and rear contacts.",
+      "result": "The device stack reached 32.5% independently certified efficiency. The result validates the integrated contact stack.",
+      "evidence": "Abstract and the discussion of contact potential and the optimized tandem. Front and rear optical changes contribute to the device-level result."
+    },
+    {
+      "title": "Perovskite/silicon tandem solar cells with bilayer interface passivation",
+      "year": 2024,
+      "doi": "10.1038/s41586-024-07997-7",
+      "venue": "Nature",
+      "candidate": true,
+      "background": "Two-terminal monolithic perovskite/silicon tandems require low recombination alongside selective carrier extraction.",
+      "question": "Can a passivating top interface suppress nonradiative loss without compromising electron extraction?",
+      "design": "Compare untreated, ultrathin LiF and LiF plus diammonium-diiodide interfaces with interfacial mapping and spectroscopy. Integrate the bilayer with a double-textured silicon heterojunction.",
+      "result": "The integrated tandem reached 33.89% independently certified stabilized efficiency, 83.0% fill factor and nearly 1.97 V open-circuit voltage.",
+      "evidence": "Abstract and interface characterization (KPFM, ToF-SIMS and XPS). The double-texture optical contribution is distinct from the bilayer contribution."
+    },
+    {
+      "title": "Efficient perovskite/silicon tandem with asymmetric self-assembly molecule",
+      "year": 2025,
+      "doi": "10.1038/s41586-025-09333-z",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "match": "Same two-junction stack and interfacial tradeoff. The new molecule tunes the buried hole contact.",
+      "background": "Molecular contacts on textured silicon can pack unevenly and leave a recombination-active buried interface.",
+      "question": "Can molecular asymmetry improve coverage, alignment and hole selection?",
+      "design": "Design a carbazole-based asymmetric molecular monolayer, evaluate buried-interface interaction and quasi-Fermi-level splitting, and build textured silicon heterojunction tandems.",
+      "result": "The result reached nearly 2 V and up to 34.58% certified efficiency.",
+      "evidence": "Abstract. The accessible extract supports device efficiency and interfacial evidence, with limited scale and durability detail."
+    },
+    {
+      "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-11226-8",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "match": "Same textured perovskite/silicon device, with quantified tradeoffs between interfacial passivation and transport.",
+      "background": "More conjugated molecular contacts can improve conductivity while aggregating on rough textured surfaces.",
+      "question": "Can conjugation and packing be tuned to recover uniform contact without giving up charge extraction?",
+      "design": "Vary conjugation in self-assembled molecules and study coverage, alignment, extraction, and film growth. Test the tailored contact in the complete textured tandem.",
+      "result": "An optimized device gave 85% fill factor and 35.1% certified stabilized efficiency.",
+      "evidence": "Abstract. The selected evidence establishes a device result on textured silicon. It does not establish production-scale yield."
+    },
+    {
+      "title": "Band-edge-extended heterointerfaces for perovskite solar cells and tandems",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-11427-1",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "match": "Direct match for the electron-extracting interface, nonradiative recombination and stabilized efficiency. Includes single-junction and tandem tests.",
+      "background": "Electron-extraction contacts can also be sources of nonradiative loss, and conventional passivators can add transport barriers.",
+      "question": "Does extending interfacial electronic states support both extraction and passivation?",
+      "design": "Compare conjugated modulators with a conventional PEAI control. Use spectroscopy and transient measurements to probe the mechanism, then transfer the intervention to the monolithic tandem.",
+      "result": "Certified stabilized output was 27.84% in a single-junction device and 34.71% in the tandem.",
+      "evidence": "Abstract and main figure on single-junction and tandem performance. The cited operating-stability panel covers single-junction devices."
+    },
+    {
+      "title": "Flexible perovskite/silicon tandem solar cells with 33.6% efficiency",
+      "year": 2026,
+      "doi": "10.1038/s41586-025-09849-4",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "match": "Same semiconductor pair and contact-engineering logic. Flexibility and environmental durability are additional endpoints.",
+      "background": "Flexible two-junction devices need conductive contacts that tolerate bending and moisture.",
+      "question": "Can recombination-contact and transparent-electrode engineering preserve efficiency under mechanical stress?",
+      "design": "Use cerium and hydrogen co-doped indium oxide in the recombination contact and annealed front IZO. Measure certified device efficiency, bending degradation, illumination lifetime and damp heat.",
+      "result": "Certified efficiency was 33.6%. Devices retained 91% after 5,000 bends at 17.6 mm. The report gives over 2,000 h to 80% under illumination and 90% retention after 1,000 h damp heat.",
+      "evidence": "Abstract. Mechanical and moisture tests address different failure modes. Reported lifetimes are condition-specific."
+    },
+    {
+      "title": "Flexible perovskite/silicon tandem solar cell with a dual-buffer layer",
+      "year": 2026,
+      "doi": "10.1038/s41586-025-09835-w",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "match": "A perovskite/silicon contact stack with a two-layer intervention to preserve charge extraction. Adds mechanical and wafer-scale validation.",
+      "background": "Mechanical stress and deposition damage can promote delamination and degradation in flexible tandems.",
+      "question": "Can separate buffer layers improve strain accommodation and maintain a conductive contact?",
+      "design": "Use loose and dense tin oxide layers, tuning deposition purge time to alter the loose layer. Validate on an ultrathin silicon cell at coupon and wafer scales, with bending and temperature cycling.",
+      "result": "Certified efficiencies were 33.4% at 1 cm² and 29.8% at 260 cm². Devices retained over 97% after 43,000 bending cycles at about 40 mm radius.",
+      "evidence": "Abstract. The bending and thermal tests support durability under the stated conditions."
+    },
+    {
+      "title": "Thermally evaporated perovskite/silicon tandems via formamidinium eutectic",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-10970-1",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        3,
+        2,
+        4
+      ],
+      "match": "Same tandem platform and efficiency validation. The process addresses thin-film quality and manufacturing uniformity through precursor engineering.",
+      "background": "Formamidinium iodide can degrade during high-temperature evaporation, limiting uniform perovskite films at wafer scale.",
+      "question": "Can a eutectic lower the evaporation temperature while retaining quality and high efficiency?",
+      "design": "Lower the effective evaporation temperature by 36 °C on average and assess crystallinity and composition. Compare areas and test damp heat and outdoor operation.",
+      "result": "The 200 cm² device reached 30% steady-state efficiency. The reported retention was 95% after 2,000 h at 85 °C and 85% relative humidity.",
+      "evidence": "Abstract and area-scaling discussion. The outdoor observation spans two months."
+    },
+    {
+      "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-11296-8",
+      "venue": "Nature",
+      "relevance": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "match": "Same tandem technology and wide-bandgap interface engineering. Extends the validation from cells to full modules.",
+      "background": "Halide redistribution and unstable wide-bandgap films hinder deployment of high-efficiency tandems.",
+      "question": "Can an additive regulate crystallization, then stabilize the two film interfaces?",
+      "design": "Screen related additives and follow growth, interfacial enrichment and ion migration with complementary measurements. Validate cells, a module and in-vehicle field operation.",
+      "result": "Certified figures include 34.63% for a small cell and 28.01% for a 4,758.32 cm² module. The full-scale module retained 91.5% after 51 days.",
+      "evidence": "Abstract and main results on mechanism and device scale. Full-size and micro-module field observations span different times."
+    },
+    {
+      "title": "Defect passivation and optical management of triple-junction solar cells",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-11010-8",
+      "venue": "Nature",
+      "relevance": [
+        3,
+        4,
+        3,
+        3
+      ],
+      "match": "Shares the wide-bandgap perovskite/silicon stack, passivation question and optical management. An additional perovskite subcell changes electrical and optical constraints.",
+      "background": "Wide-bandgap defects and poor optical allocation limit power in a three-junction perovskite/perovskite/silicon stack.",
+      "question": "Can chemical passivation and optical current matching jointly improve output?",
+      "design": "Test a passivating ammonium molecule and tune an optical interlayer to favor the current-limiting middle cell. Track quasi-Fermi-level splitting and certify different device areas.",
+      "result": "Certified steady-state efficiencies were 32.22% at 1.046 cm² and 26.97% at 15.62 cm². The optical change increased middle-cell current by 0.5 mA/cm².",
+      "evidence": "Abstract, plus institutional publication summary. Absolute efficiency cannot be used for a like-for-like comparison with two-junction devices."
+    },
+    {
+      "title": "Homogenized contact in all-perovskite tandems using tailored 2D perovskite",
+      "year": 2024,
+      "doi": "10.1038/s41586-024-08158-6",
+      "venue": "Nature",
+      "relevance": [
+        2,
+        4,
+        4,
+        3
+      ],
+      "match": "Shares the wide-bandgap perovskite/C60 electron contact and the recombination/extraction question. It uses a narrow-bandgap perovskite bottom cell.",
+      "background": "Wide-bandgap perovskite/C60 contacts can have spatially varying potentials and recombination losses that matter at square-centimetre areas.",
+      "question": "Can a mixed molecular treatment passivate and homogenize the electron contact without creating a transport barrier?",
+      "design": "Combine molecules with complementary roles in surface passivation and charge transport. Assess wide-bandgap subcells at square-centimetre scale and stack them with a narrow-bandgap perovskite.",
+      "result": "The wide-bandgap device reached 1.35 V and 20.5% efficiency. The 1.05 cm² all-perovskite tandem achieved 28.2% certified efficiency.",
+      "evidence": "Abstract and contact-homogeneity discussion. The contact mechanism is comparable across architectures. Absolute tandem efficiencies are architecture-dependent."
+    }
+  ]
+}
